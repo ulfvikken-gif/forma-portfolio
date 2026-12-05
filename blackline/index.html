@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BLACKLINE DETAILING — демонстрационная концепция премиального автодетейлинга студии FORMA.">
+  <meta name="theme-color" content="#08090c">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>BLACKLINE DETAILING — премиальный автодетейлинг</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">К содержанию</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2c0 6 4 10 10 10-6 0-10 4-10 10 0-6-4-10-10-10 6 0 10-4 10-10Z"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6l8-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/></symbol>
+</svg>
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="BLACKLINE DETAILING — в начало"><img src="assets/mark.svg" width="28" height="28" alt=""><span>BLACKLINE<small>DETAILING</small></span></a>
+    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Открыть меню"><span></span><span></span></button>
+    <nav id="primary-nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a><a href="#studio">О студии</a><a href="#gallery">Наши работы</a><a href="#calc">Калькулятор</a><a href="#booking">Контакты</a>
+    </nav>
+    <a class="button button-outline header-cta" href="#booking">Записаться <svg class="icon"><use href="#diagonal"/></svg></a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <picture class="hero-art">
+      <source media="(max-width: 700px)" srcset="assets/hero-mobile.webp">
+      <img src="assets/hero.webp" alt="" fetchpriority="high" width="1536" height="1024">
+    </picture>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Премиальный автодетейлинг</p>
+        <h1 id="hero-title">Безупречный вид.<br><span>В каждой детали.</span></h1>
+        <p class="hero-description">Профессиональная полировка, керамическая защита и восстановление интерьера. Раскройте истинный характер вашего автомобиля.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#calc">Рассчитать стоимость <svg class="icon"><use href="#arrow"/></svg></a>
+          <a class="button button-outline" href="#services">Смотреть услуги</a>
+        </div>
+      </div>
+      <ul class="hero-benefits">
+        <li><svg class="icon"><use href="#target"/></svg> Индивидуальный подход</li>
+        <li><svg class="icon"><use href="#spark"/></svg> Профессиональные составы</li>
+        <li><svg class="icon"><use href="#shield"/></svg> Комплексный уход</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head reveal"><div><p class="eyebrow">Услуги</p><h2 id="services-title">Уход без компромиссов</h2></div><p>От деликатной очистки до защиты кузова и восстановления интерьера.</p></div>
+      <div class="service-grid">
+        <article class="service-card reveal" data-service="polish" data-price="15000">
+          <img src="assets/polish.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Полировка кузова</h3><p>Восстанавливает блеск и убирает мелкие дефекты лака.</p>
+            <div class="service-end"><span class="price"><small>от</small> 15 000 ₽</span><button class="service-toggle" type="button" aria-label="В расчёт: Полировка кузова" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+        <article class="service-card reveal" data-service="ceramic" data-price="24000">
+          <img src="assets/ceramic.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Керамическая защита</h3><p>Защитное покрытие для лакокрасочной поверхности.</p>
+            <div class="service-end"><span class="price"><small>от</small> 24 000 ₽</span><button class="service-toggle" type="button" aria-label="В расчёт: Керамическая защита" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+        <article class="service-card reveal" data-service="interior" data-price="9000">
+          <img src="assets/interior.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Химчистка салона</h3><p>Глубокая очистка текстиля, кожи и пластика.</p>
+            <div class="service-end"><span class="price"><small>от</small> 9 000 ₽</span><button class="service-toggle" type="button" aria-label="В расчёт: Химчистка салона" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+        <article class="service-card reveal" data-service="film" data-price="">
+          <img src="assets/film.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Защитная плёнка</h3><p>Защита уязвимых участков кузова от сколов и царапин.</p>
+            <div class="service-end"><span class="price">После осмотра</span><button class="service-toggle" type="button" aria-label="В расчёт: Защитная плёнка" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+        <article class="service-card reveal" data-service="glass" data-price="3500">
+          <img src="assets/glass.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Защита стёкол</h3><p>Гидрофобная обработка наружных стёкол.</p>
+            <div class="service-end"><span class="price"><small>от</small> 3 500 ₽</span><button class="service-toggle" type="button" aria-label="В расчёт: Защита стёкол" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+        <article class="service-card reveal" data-service="sale" data-price="">
+          <img src="assets/sale.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Предпродажная подготовка</h3><p>Комплексный уход за кузовом и салоном перед продажей.</p>
+            <div class="service-end"><span class="price">После осмотра</span><button class="service-toggle" type="button" aria-label="В расчёт: Предпродажная подготовка" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+        <article class="service-card reveal" data-service="wash" data-price="2500">
+          <img src="assets/wash.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Детейлинг-мойка</h3><p>Деликатная многоэтапная очистка кузова и колёс.</p>
+            <div class="service-end"><span class="price"><small>от</small> 2 500 ₽</span><button class="service-toggle" type="button" aria-label="В расчёт: Детейлинг-мойка" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+        <article class="service-card reveal" data-service="leather" data-price="4500">
+          <img src="assets/leather.webp" alt="" loading="lazy" decoding="async">
+          <div class="service-copy"><h3>Уход за кожей</h3><p>Очистка и кондиционирование кожаных поверхностей.</p>
+            <div class="service-end"><span class="price"><small>от</small> 4 500 ₽</span><button class="service-toggle" type="button" aria-label="В расчёт: Уход за кожей" aria-pressed="false" disabled><span aria-hidden="true">+</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section studio" id="studio" aria-labelledby="studio-title">
+    <div class="wrap studio-grid reveal">
+      <figure class="studio-art"><img src="assets/studio.webp" alt="Чёрное спортивное купе в тёмной студии с красным светом" loading="lazy" decoding="async"></figure>
+      <div class="studio-copy">
+        <p class="eyebrow">О студии</p><h2 id="studio-title">Совершенство начинается с деталей</h2>
+        <p>BLACKLINE — концепция современной детейлинг-студии, в которой профессиональный уход за автомобилем сочетается с вниманием к каждой детали.</p>
+        <ul class="studio-features">
+          <li><svg class="icon"><use href="#spark"/></svg> Профессиональные материалы</li>
+          <li><svg class="icon"><use href="#target"/></svg> Индивидуальный подход</li>
+          <li><svg class="icon"><use href="#shield"/></svg> Контроль качества</li>
+          <li><svg class="icon"><use href="#list"/></svg> Прозрачная стоимость</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head reveal"><div><p class="eyebrow">Наши работы</p><h2 id="gallery-title">Результат, который<br>видно без слов</h2></div><p>Демонстрационные изображения, созданные для концепции BLACKLINE.</p></div>
+      <div class="gallery-grid reveal">
+        <a class="gallery-item gallery-lead" href="assets/finish.webp"><img src="assets/finish.webp" alt="Студийный свет отражается в чёрном кузове" loading="lazy" decoding="async"><span class="gallery-caption">Полировка кузова <svg class="icon"><use href="#diagonal"/></svg></span></a>
+        <a class="gallery-item" href="assets/wheel.webp"><img src="assets/wheel.webp" alt="Легкосплавный диск и чёрное крыло купе" loading="lazy" decoding="async"><span class="gallery-caption">Предпродажная подготовка <svg class="icon"><use href="#diagonal"/></svg></span></a>
+        <a class="gallery-item" href="assets/interior.webp"><img src="assets/interior.webp" alt="Передняя часть кожаного салона спортивного купе" loading="lazy" decoding="async"><span class="gallery-caption">Химчистка салона <svg class="icon"><use href="#diagonal"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+  <section class="section calculator" id="calc" aria-labelledby="calc-title">
+    <div class="wrap">
+      <div class="section-head reveal"><div><p class="eyebrow">Калькулятор</p><h2 id="calc-title">Рассчитайте стоимость</h2></div><p>Выберите класс автомобиля и добавьте нужные услуги. Расчёт предварительный.</p></div>
+      <noscript><p>Для интерактивного расчёта включите JavaScript. Базовые цены доступны в каталоге.</p></noscript>
+      <div class="calc-grid reveal">
+        <div class="panel calc-options">
+          <label class="field-label" for="car">Класс автомобиля</label>
+          <select id="car">
+            <option value="1">Компактный автомобиль</option>
+            <option value="1" selected>Седан</option>
+            <option value="1.2">Кроссовер</option>
+            <option value="1.4">Внедорожник / минивэн</option>
+          </select>
+          <fieldset><legend>Услуги</legend><div id="options"></div></fieldset>
+        </div>
+        <div class="panel calc-summary">
+          <h3>Ваш расчёт</h3>
+          <p id="current-car">Седан</p>
+          <ul id="selection"></ul>
+          <div class="calc-total" aria-live="polite" aria-atomic="true"><p>Предварительная стоимость</p><strong id="total">2 500 ₽</strong><small id="quote-note" hidden>Услуги с ценой после осмотра оплачиваются отдельно от рассчитанной суммы.</small></div>
+          <button class="button button-primary" id="transfer" type="button" disabled>Записаться по расчёту <svg class="icon"><use href="#arrow"/></svg></button>
+          <button class="reset" id="reset" type="button" disabled>Сбросить расчёт</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section process" aria-labelledby="process-title">
+    <div class="wrap reveal">
+      <p class="eyebrow">Процесс</p><h2 id="process-title">Этапы работы</h2>
+      <ol class="steps"><li><span>01</span>Заявка</li><li><span>02</span>Осмотр автомобиля</li><li><span>03</span>Согласование услуг</li><li><span>04</span>Выполнение работ</li><li><span>05</span>Выдача автомобиля</li></ol>
+    </div>
+  </section>
+  <section class="section booking" id="booking" aria-labelledby="booking-title">
+    <img class="booking-art" src="assets/booking.webp" alt="" loading="lazy" decoding="async">
+    <div class="wrap booking-grid reveal">
+      <div><p class="eyebrow">Запись</p><h2 id="booking-title">Ваш автомобиль заслуживает большего</h2><p>Подберите необходимые услуги и рассчитайте предварительную стоимость ухода за вашим автомобилем.</p><a class="text-link" href="#calc">К калькулятору <svg class="icon"><use href="#diagonal"/></svg></a></div>
+      <form class="panel booking-form" id="form" autocomplete="off" aria-describedby="demo-note">
+        <h3>Демонстрационная заявка</h3>
+        <p id="demo-note">Используйте тестовые данные. Форма проверяет их только в вашем браузере.</p>
+        <div class="form-pair">
+          <label>Имя<input required name="name" placeholder="Алексей" maxlength="80"></label>
+          <label>Телефон<input required name="phone" type="tel" placeholder="+7 900 000-00-00" maxlength="24"></label>
+        </div>
+        <label>Марка и модель автомобиля<input required name="model" placeholder="Например, Audi A5" maxlength="100"></label>
+        <label>Выбранные услуги<input required id="request" name="services" placeholder="Например, полировка" maxlength="260"></label>
+        <p class="form-estimate" id="form-estimate" hidden></p>
+        <label>Комментарий <span>(необязательно)</span><textarea name="comment" rows="3" maxlength="500" placeholder="Что важно учесть?"></textarea></label>
+        <button class="button button-primary" type="submit" disabled>Проверить заявку <svg class="icon"><use href="#arrow"/></svg></button>
+        <p class="notice" role="status" id="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <div><a class="brand" href="#top" aria-label="BLACKLINE DETAILING — в начало"><img src="assets/mark.svg" width="28" height="28" alt=""><span>BLACKLINE<small>DETAILING</small></span></a><p>Концепция премиальной студии ухода за автомобилем. Цены условные.</p></div>
+      <nav aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#studio">О студии</a><a href="#gallery">Наши работы</a><a href="#calc">Калькулятор</a><a href="#booking">Контакты</a></nav>
+    </div>
+    <div class="footer-bottom"><span>Демонстрационный проект студии FORMA</span><span>Design &amp; Development by <strong>FORMA</strong></span></div>
+  </div>
+</footer>
+<dialog id="lightbox" aria-labelledby="image-title"><figure><button class="lightbox-close" type="button" aria-label="Закрыть фотографию">×</button><img alt=""><figcaption id="image-title"></figcaption></figure></dialog>
+</body>
+</html>
